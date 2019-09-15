@@ -8,6 +8,6 @@ kubectl is the client software, that provides API to seamlessly interact with th
 
 >> brew cask install minikube
 
-Install XHYVE to make the container use the xhyve instead of VM
+Install XHYVE to make the miniKube VM to use the xhyve instead of Virtual Box
 
 >> brew install docker-machine-driver-xhyve

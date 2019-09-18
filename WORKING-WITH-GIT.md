@@ -1,3 +1,25 @@
+# Managing Changes
+
+## Validate files that got changed
+
+>> git status
+
+## Add files and make it ready for commit
+
+>> git add <filename>
+
+## Perform Commit
+
+>> git commit -m "<Message>"
+
+By the above command, the changes that are added for commit will be applied to the checkout repo with commit message <Message>
+
+>> git commit -a -m "<Message>"
+
+If we need to commit all the changes performed in the checkout branch we can merge the add and commit operation into one by using the option -a (add).
+
+
+
 # Managing Branches
 ## Creating Branches
 

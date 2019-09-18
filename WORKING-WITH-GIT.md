@@ -23,6 +23,12 @@ This will create a new branch from the Branch_1 by name <New_Branch_Name> and wi
 
 _e.g) git diff master remotes/origin/master_
 
+## Syncing Local Branch with remote branch
+
+>> git checkout **<local_Branch>**
+
+>> git pull
+
 ## Deleting Branches
 
 ### Deleting Local Branch

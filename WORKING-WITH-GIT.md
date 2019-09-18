@@ -10,11 +10,11 @@
 
 ## Perform Commit
 
->> git commit -m "<Message>"
+>> git commit -m "_**<Message_desc>**_"
 
-By the above command, the changes that are added for commit will be applied to the checkout repo with commit message <Message>
+By the above command, the changes that are added for commit will be applied to the checkout repo with commit message <Message_desc>
 
->> git commit -a -m "<Message>"
+>> git commit -a -m "_**<Message_desc>**_"
 
 If we need to commit all the changes performed in the checkout branch we can merge the add and commit operation into one by using the option -a (add).
 

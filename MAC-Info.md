@@ -15,6 +15,7 @@ _$ xcode-select --install_
 ## Black Screen on External Display with macOS Catalina
 
 > System Preferences > Security & Privacy > Screen Recording 
+
 Enable the Display Drivers
 
 Below link will be of help 

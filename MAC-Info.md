@@ -18,4 +18,4 @@ _$ xcode-select --install_
 Enable the Display Drivers
 
 Below link will be of help 
-Click Here (https://appletoolbox.com/external-display-shows-black-screen-macos-catalina-and-other-issues-fix/)
+[Click Here](https://appletoolbox.com/external-display-shows-black-screen-macos-catalina-and-other-issues-fix/)

@@ -11,3 +11,11 @@ _xcrun: error: invalid active developer path (/Library/Developer/CommandLineTool
 update Xcode command line tool
 
 _$ xcode-select --install_
+
+## Black Screen on External Display with macOS Catalina
+
+> System Preferences > Security & Privacy > Screen Recording 
+Enable the Display Drivers
+
+Below link will be of help 
+Click Here (https://appletoolbox.com/external-display-shows-black-screen-macos-catalina-and-other-issues-fix/)

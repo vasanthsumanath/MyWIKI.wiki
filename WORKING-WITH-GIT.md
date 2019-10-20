@@ -57,6 +57,10 @@ _e.g) git diff master remotes/origin/master_
 
 >> git pull
 
+## Pushing new checkout Local Branch to Remote
+
+>> git push -u origin <new_branch_name>
+
 ## Deleting Branches
 
 ### Deleting Local Branch

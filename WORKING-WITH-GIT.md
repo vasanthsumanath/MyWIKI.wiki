@@ -39,6 +39,12 @@ This will create a new branch from the current check out branch by name <New_Bra
 
 This will create a new branch from the Branch_1 by name <New_Branch_Name> and will make the new branch as the working branch.
 
+## Renaming Branches
+
+### Renaming the local checkout Branch
+
+>> git branch -m <New_Name>
+
 ## Comparing Branches
 
 >> git diff **<Branch_1>** **<Branch_2>** 

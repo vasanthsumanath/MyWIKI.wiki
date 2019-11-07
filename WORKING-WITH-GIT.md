@@ -95,3 +95,14 @@ Below command to delete the Branches from local remote branch that are deleted f
 
 More details in the URL:
 [Click here](https://www.zyxware.com/articles/3541/solved-git-branches-deleted-from-remote-still-appearing-in-local-repositories)
+
+### Copy file <file1 & file 2> from one Branch<`BranchA`> to Another<`BranchB`>
+
+1) Checkout to BranchB
+
+>>`git checkout BranchB`
+
+2) Checkout the files from BranchA that needs to be copied into BranchB
+
+>>`git checkout BranchA file1 file2`
+

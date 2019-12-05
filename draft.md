@@ -1,0 +1,1 @@
+docker run --name <CONTAINER NAME> -p 1521:1521 -p 5500:5500 -e ORACLE_SID=<ORACLE_SID> -e ORACLE_PDB=<PDB_CONTAINER_NAME> -e ORACLE_PWD=<sys sysdba pdbadmin password> -v <mount local folder for data persitance>:/opt/oracle/oradata <docker Repository>:<TAG>

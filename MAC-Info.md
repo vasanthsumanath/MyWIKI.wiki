@@ -24,3 +24,9 @@ Below link will be of help
 ## Command to Install Homebrew in Mac
 
 ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" ```
+
+## Steps to Install OpenJDK V11 in Mac
+
+* Get the tar file for Mac from [here](https://jdk.java.net/archive/)
+## Command to Install Kafka in Mac
+

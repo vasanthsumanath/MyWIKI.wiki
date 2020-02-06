@@ -66,3 +66,5 @@ brew install kafka
 ## Command to Install jq
 
 ```brew install jq```
+
+More on [jq](https://stedolan.github.io/jq/)

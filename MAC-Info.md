@@ -51,3 +51,7 @@ _Error: An unsatisfied requirement failed this build._
 ```
 brew cask install homebrew/cask-versions/adoptopenjdk8
 ```
+
+## Command to List All Java Version installed in Mac
+
+```/usr/libexec/java_home -V.```

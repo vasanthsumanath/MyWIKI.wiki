@@ -28,5 +28,12 @@ Below link will be of help
 ## Steps to Install OpenJDK V11 in Mac
 
 * Get the tar file for Mac from [here](https://jdk.java.net/archive/)
+* untar the download
+
+   ```tar -xvf openjdk-11.0.2_osx-x64_bin.tar.gz```
+* Move the extract to /Library/Java/JavaVirtualMachines/
+
+   ```sudo mv jdk-11.0.2.jdk/ /Library/Java/JavaVirtualMachines/```
+
 ## Command to Install Kafka in Mac
 

@@ -62,3 +62,7 @@ brew install kafka
 ## Command to List All Java Version installed in Mac
 
 ```/usr/libexec/java_home -V```
+
+## Command to Install jq
+
+```brew install jq```

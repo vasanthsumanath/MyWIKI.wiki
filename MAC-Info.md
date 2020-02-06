@@ -20,3 +20,7 @@ Enable the Display Drivers
 
 Below link will be of help 
 [Click Here](https://appletoolbox.com/external-display-shows-black-screen-macos-catalina-and-other-issues-fix/)
+
+## Command to Install Homebrew in Mac
+
+```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" ```

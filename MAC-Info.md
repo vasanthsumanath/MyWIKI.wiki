@@ -37,3 +37,17 @@ Below link will be of help
 
 ## Command to Install Kafka in Mac
 
+* Install Java V8 as its a pre requisite for Kafka when installed using Brew as of 6th Feb 2020
+
+```
+_kafka: Java 1.8 is required to install this formula._
+_Install AdoptOpenJDK 8 with Homebrew Cask:_
+  _brew cask install homebrew/cask-versions/adoptopenjdk8_
+_Error: An unsatisfied requirement failed this build._
+```
+
+* Install Java V8 using brew as shown below
+
+```
+brew cask install homebrew/cask-versions/adoptopenjdk8
+```

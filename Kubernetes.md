@@ -6,7 +6,7 @@ kubectl is the client software, that provides API to seamlessly interact with th
 
 >> brew install kubectl
 
->> brew cask install minikube
+>> brew install minikube
 
 Install XHYVE to make the miniKube VM to use the xhyve instead of Virtual Box
 

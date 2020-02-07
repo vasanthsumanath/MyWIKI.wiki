@@ -1,0 +1,1 @@
+Use the [link](https://docs.docker.com/docker-for-mac/install/) to deploy docker into MAC 

@@ -36,6 +36,8 @@ Command to edit the config file directly inside the namespace
 
 >>kubectl edit cm -n logging < Config name >
 
+>>kubectl apply -f config-map.yaml
+
 Deleting the pod will redeploy the pod inside the AKS namespace with new configuration
 
 >>kubectl delete pod < pod name > -n < namespace >

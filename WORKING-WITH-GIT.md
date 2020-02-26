@@ -106,3 +106,18 @@ More details in the URL:
 
 >>`git checkout BranchA file1 file2`
 
+## Error
+
+### git gui not working after installing in Mac (e.g. Mountain Lion)
+
+#### Fix
+Edit your git config to an add an entry for gui in the alias section
+
+
+
+>> [alias]
+
+>> gui = !sh -c '/usr/local/git/libexec/git-core/git-gui'
+
+
+

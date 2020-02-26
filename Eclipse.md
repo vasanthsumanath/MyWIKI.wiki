@@ -4,7 +4,7 @@
 
 * Get the Lombok jar from the maven repo
 
-`/Users/vasanths/.m2/repository/org/projectlombok/lombok/1.18.12/lombok-1.18.12.jar`
+`${HOME}/.m2/repository/org/projectlombok/lombok/1.18.12/lombok-1.18.12.jar`
 
 * Place the same inside package contents of eclipse for mac, details below
 

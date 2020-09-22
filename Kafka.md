@@ -10,6 +10,10 @@ Refer to http://kafka.apache.org/downloads for the latest version of the Kafka
 
 Note for Kafka, java version 8 is the pre requisite.
 
+setting Java to point version 8,
+
+https://serverfault.com/questions/814064/set-jdk-8-as-the-default-java-on-debian-8
+
 
 ***
 

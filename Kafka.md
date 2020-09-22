@@ -21,3 +21,19 @@ https://serverfault.com/questions/814064/set-jdk-8-as-the-default-java-on-debian
 ***
 
 `~/kafka/bin/zookeeper-server-start.sh -daemon ~/kafka/config/zookeeper.properties`
+
+command to check zookeeper is up, health check, should return imok
+
+`echo "ruok"|nc localhost 2181; echo`
+imok
+
+If you are getting the below error
+
+`ubuntu@ip-172-31-37-175:~/kafka/bin$ echo "ruok"|nc localhost 2181 ; echo`
+
+`ruok is not executed because it is not in the whitelist.`
+
+ensure set the below attribute in the zookeeper config (zookeeper.properties) file
+
+`4lw.commands.whitelist=*`
+

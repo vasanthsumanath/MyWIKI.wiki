@@ -37,3 +37,55 @@ ensure set the below attribute in the zookeeper config (zookeeper.properties) fi
 
 `4lw.commands.whitelist=*`
 
+`ubuntu@ip-172-31-37-175:~/kafka/bin$ echo "stat"|nc localhost 2181; echo`
+
+`Zookeeper version: 3.5.8-f439ca583e70862c3068a1f2a7d4d068eec33315, built on 05/04/2020 15:53 GMT`
+`Clients:`
+ `/127.0.0.1:51572[0](queued=0,recved=1,sent=0)`
+
+`Latency min/avg/max: 0/0/0`
+`Received: 25`
+`Sent: 24`
+`Connections: 1`
+`Outstanding: 0`
+`Zxid: 0x0`
+`Mode: standalone`
+`Node count: 5`
+`ubuntu@ip-172-31-37-175:~/kafka/bin$ echo "conf"|nc localhost 2181; echo`
+`clientPort=2181`
+`secureClientPort=-1`
+`dataDir=/tmp/zookeeper/version-2`
+`dataDirSize=424`
+`dataLogDir=/tmp/zookeeper/version-2`
+`dataLogSize=424`
+`tickTime=3000`
+`maxClientCnxns=0`
+`minSessionTimeout=6000`
+`maxSessionTimeout=60000`
+`serverId=0`
+
+`ubuntu@ip-172-31-37-175:~/kafka/bin$ echo "ruok"|nc localhost 2181; echo`
+
+`imok`
+
+`ubuntu@ip-172-31-37-175:~/kafka/bin$ echo "isro"|nc localhost 2181; echo`
+
+`rw`
+
+`ubuntu@ip-172-31-37-175:~/kafka/bin$ echo "mntr"|nc localhost 2181; echo`
+
+`zk_version	3.5.8-f439ca583e70862c3068a1f2a7d4d068eec33315, built on 05/04/2020 15:53 GMT`
+`zk_avg_latency	0`
+`zk_max_latency	0`
+`zk_min_latency	0`
+`zk_packets_received	32`
+`zk_packets_sent	31`
+`zk_num_alive_connections	1`
+`zk_outstanding_requests	0`
+`zk_server_state	standalone`
+`zk_znode_count	5`
+`zk_watch_count	0`
+`zk_ephemerals_count	0`
+`zk_approximate_data_size	44`
+`zk_open_file_descriptor_count	132`
+`zk_max_file_descriptor_count	1048576`

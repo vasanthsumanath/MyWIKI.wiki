@@ -1,7 +1,19 @@
-Installing KAFKA in Ubuntu
+**Installing KAFKA in Ubuntu**
+***
 
-`sudo apt-get install -y wget net-tools netcat tar openjdk-11-jdk`
+
+`sudo apt-get install -y wget net-tools netcat tar openjdk-8-jdk`
 
 `wget https://downloads.apache.org/kafka/2.6.0/kafka_2.13-2.6.0.tgz`
 
 Refer to http://kafka.apache.org/downloads for the latest version of the Kafka
+
+Note for Kafka, java version 8 is the pre requisite.
+
+
+***
+
+**Start Zookeeper**
+***
+
+`~/kafka/bin/zookeeper-server-start.sh -daemon ~/kafka/config/zookeeper.properties`

@@ -89,3 +89,58 @@ ensure set the below attribute in the zookeeper config (zookeeper.properties) fi
 `zk_approximate_data_size	44`
 `zk_open_file_descriptor_count	132`
 `zk_max_file_descriptor_count	1048576`
+
+
+***
+
+**Setting up Zookeeper & Kafka as Service**
+
+***
+
+`sudo vi /etc/systemd/system/zookeeper.service`
+
+[Unit]
+
+Description=Apache Zookeeper server
+
+Documentation=http://zookeeper.apche.org
+
+Requires=network.target remote-fs.target
+
+After=network.target remote-fs.target
+
+
+[Service]
+
+Type=simple
+
+ExecStart=/home/ubuntu/kafka/bin/zookeeper-server-start.sh /home/ubuntu/kafka/config/zookeeper.properties
+
+ExecStop=/home/ubuntu/kafka/bin/zookeeper-server-stop.sh
+
+
+[Install]
+
+WantedBy=multi-user.target
+
+`sudo vi /etc/systemd/system/kafka.service`
+
+`sudo systemctl enable zookeeper`
+
+`sudo systemctl enable kafka`
+
+`sudo systemctl status zookeeper`
+
+`sudo systemctl status kafka`
+
+`sudo systemctl daemon-reload`
+
+`sudo systemctl start kafka`
+
+`sudo systemctl stop kafka`
+
+`sudo systemctl stop zookeeper`
+
+`sudo journalctl -u kafka`
+
+`sudo journalctl -u zookeeper`

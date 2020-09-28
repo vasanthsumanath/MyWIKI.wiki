@@ -26,4 +26,7 @@ Now digitally sign the cert-file with the CA.
 
 `openssl x509 -req -CA ca-cert -CAkey ca-key -in cert-file -out cert-signed -days 365 -CAcreateserial -passin pass:$SRVPASS`
 
+6) To view the signed certificate in verbose mode
+
+`keytool -printcert -v -file cert-signed`
 

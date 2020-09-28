@@ -15,3 +15,15 @@ ca-key will hold the private key and ca-cert will hold the public key.
 4) How to list the keystore
 
 `keytool -list -v -keystore kafka.server.keystore.jks`
+
+5) Digitally signing the certificate with CA, is a 2 step process
+
+Create the public key certificate
+
+`keytool -keystore kafka.server.keystore.jks -certreq -file cert-file -storepass $SRVPASS -keypass $SRVPASS`
+
+Now digitally sign the cert-file with the CA.
+
+`openssl x509 -req -CA ca-cert -CAkey ca-key -in cert-file -out cert-signed -days 365 -CAcreateserial -passin pass:$SRVPASS`
+
+

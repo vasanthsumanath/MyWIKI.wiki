@@ -30,3 +30,13 @@ Now digitally sign the cert-file with the CA.
 
 `keytool -printcert -v -file cert-signed`
 
+7) Creating trust store client side.
+
+`keytool -keystore kafka.server.truststore.jks -alias CARoot -import -file ca-cert -storepass $SRVPASS -keypass $SRVPASS -noprompt`
+
+8) Import the CA public key and the Signed public Certificate into the keystore
+
+`keytool -keystore kafka.server.keystore.jks -alias CARoot -import -file ca-cert -storepass $SRVPASS -keypass $SRVPASS -noprompt`
+Certificate was added to keystore
+
+`keytool -keystore kafka.server.keystore.jks -import -file cert-signed -storepass $SRVPASS -keypass $SRVPASS -noprompt`

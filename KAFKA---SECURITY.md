@@ -121,3 +121,6 @@ Now import both the CA public certificate and the client signed certificate into
 
 `keytool -keystore kafka.client.keystore.jks -alias my-local-pc -import -file client-cert-signed -storepass $CLIPASS -keypass $CLIPASS -noprompt`
 
+Now edit the server.properties to enable SSL authentication.
+
+ssl.client.auth=required

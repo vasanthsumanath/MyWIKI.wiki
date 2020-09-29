@@ -56,8 +56,14 @@ Certificate was added to keystore
 
 `mkdir -p ./kafka_security/ssl`
 
-10)
+10) Copy the public key of the CA from CA source.
 
 `cd ./kafka_security/ssl`
 
 `export CLIPASS=clientsecret`
+
+`scp -i ~/.ssh/kafka-security.pem ubuntu@ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com:/home/ubuntu/ssl/ca-cert .`
+
+11) Add the downloaded public key into the keystore at client side (truststore)
+
+`keytool -keystore kafka.client.truststore.jks -alias CARoot -import -file ca-cert -storepass $CLIPASS -keypass $CLIPASS -noprompt`

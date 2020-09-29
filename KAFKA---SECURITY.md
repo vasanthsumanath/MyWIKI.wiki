@@ -124,3 +124,12 @@ Now import both the CA public certificate and the client signed certificate into
 Now edit the server.properties to enable SSL authentication.
 
 `ssl.client.auth=required`
+
+At the client side add the below properties
+
+`security.protocol=SSL`
+`ssl.truststore.location=/Users/vasanths/kafka_security/ssl/kafka.client.truststore.jks`
+`ssl.truststore.password=clientsecret`
+`ssl.keystore.location=/Users/vasanths/kafka_security/ssl/kafka.client.keystore.jks`
+`ssl.keystore.password=clientsecret`
+`ssl.key.password=clientsecret`

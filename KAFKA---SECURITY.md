@@ -86,3 +86,9 @@ Below command to validate whether the SSL setting is success
 `security.protocol=SSL`
 `ssl.truststore.location=/Users/vasanths/kafka_security/ssl/kafka.client.truststore.jks`
 `ssl.truststore.password=clientsecret`
+
+Can test this using below
+
+`kafka-console-producer --broker-list ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com:9093 --topic kafka-security-topic --producer.config ~/kafka_security/ssl/kafka_client.properties`
+
+`kafka-console-consumer --bootstrap-server ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com:9093 --topic kafka-security-topic --consumer.config ~/kafka_security/ssl/kafka_client.properties`

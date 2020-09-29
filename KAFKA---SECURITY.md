@@ -100,3 +100,7 @@ Can test this using below
 Creating certificate at the client side
 
 `keytool -genkey -keystore kafka.client.keystore.jks -validity 365 -storepass $CLIPASS -keypass $CLIPASS -dname "CN=MyLaptop" -alias my-local-pc -storetype pkcs12 -keyalg RSA`
+
+Generate the public key requesting to be digitally signed by the CA authority
+
+`keytool -keystore kafka.client.keystore.jks -certreq -file client-cert-sign-request -alias my-local-pc -storepass $CLIPASS -keypass $CLIPASS`

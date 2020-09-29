@@ -104,3 +104,9 @@ Creating certificate at the client side
 Generate the public key requesting to be digitally signed by the CA authority
 
 `keytool -keystore kafka.client.keystore.jks -certreq -file client-cert-sign-request -alias my-local-pc -storepass $CLIPASS -keypass $CLIPASS`
+
+Move the public certificate generated into the CA server to create the digitally signed certificate.
+
+`scp -i ~/.ssh/kafka-security.pem ./client-cert-sign-request ubuntu@ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com:/tmp/`
+
+`openssl x509 -req -CA ca-cert -CAkey ca-key -in /tmp/client-cert-sign-request -out /tmp/client-cert-signed -days 365 -CAcreateserial -passin pass:serversecret`

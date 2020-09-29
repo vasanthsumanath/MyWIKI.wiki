@@ -97,3 +97,6 @@ Can test this using below
 
 # Enabling SSL Authentication
 
+Creating certificate at the client side
+
+`keytool -genkey -keystore kafka.client.keystore.jks -validity 365 -storepass $CLIPASS -keypass $CLIPASS -dname "CN=MyLaptop" -alias my-local-pc -storetype pkcs12 -keyalg RSA`

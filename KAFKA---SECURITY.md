@@ -51,3 +51,13 @@ Certificate was added to keystore
 
 
 # CREATING TRUSTSTORE AT CLIENT SIDE
+
+9) create a subdirectory to hold the SSL details
+
+`mkdir -p ./kafka_security/ssl`
+
+10)
+
+`cd ./kafka_security/ssl`
+
+`export CLIPASS=clientsecret`

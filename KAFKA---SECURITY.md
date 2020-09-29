@@ -123,4 +123,4 @@ Now import both the CA public certificate and the client signed certificate into
 
 Now edit the server.properties to enable SSL authentication.
 
-ssl.client.auth=required
+`ssl.client.auth=required`

@@ -1,3 +1,4 @@
+# CREATING CA
 1) Create Sub directory ssl.
 
 `mkdir ssl; cd ssl`
@@ -7,6 +8,8 @@
 `openssl req -new -newkey rsa:4096 -days 365 -x509 -subj "/CN=Kafka-Security-CA" -keyout ca-key -out ca-cert -nodes`
 
 ca-key will hold the private key and ca-cert will hold the public key.
+
+# CREATING KEYSTORE AT SERVER SIDE
 
 3) Creating KeyStore at the server side
 `export SRVPASS=serversecret`
@@ -45,3 +48,6 @@ Now digitally sign the cert-file with the CA.
 Certificate was added to keystore
 
 `keytool -keystore kafka.server.keystore.jks -import -file cert-signed -storepass $SRVPASS -keypass $SRVPASS -noprompt`
+
+
+# CREATING TRUSTSTORE AT CLIENT SIDE

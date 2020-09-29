@@ -114,3 +114,10 @@ Move the public certificate generated into the CA server to create the digitally
 Copy the generated signed certificate back into the client machine
 
 `scp -i ~/.ssh/kafka-security.pem ubuntu@ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com:/tmp/client-cert-signed ./`
+
+Now import both the CA public certificate and the client signed certificate into the Keystore at client side.
+
+`keytool -keystore kafka.client.keystore.jks -alias CARoot -import -file ca-cert -storepass $CLIPASS -keypass $CLIPASS -noprompt`
+
+`keytool -keystore kafka.client.keystore.jks -alias my-local-pc -import -file client-cert-signed -storepass $CLIPASS -keypass $CLIPASS -noprompt`
+

@@ -49,6 +49,19 @@ Certificate was added to keystore
 
 `keytool -keystore kafka.server.keystore.jks -import -file cert-signed -storepass $SRVPASS -keypass $SRVPASS -noprompt`
 
+Add below properties into the kafka server properties file
+
+`listeners=PLAINTEXT://0.0.0.0:9092,SSL://0.0.0.0:9093`
+`advertised.listeners=PLAINTEXT://ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com:9092,SSL://ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com:9093`
+`ssl.keystore.location=/home/ubuntu/ssl/kafka.server.keystore.jks`
+`ssl.keystore.password=serversecret`
+`ssl.key.password=serversecret`
+`ssl.truststore.location=/home/ubuntu/ssl/kafka.server.truststore.jks`
+`ssl.truststore.password=serversecret`
+
+Below command to validate whether the SSL setting is success
+
+`openssl s_client -connect ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com:9093`
 
 # CREATING TRUSTSTORE AT CLIENT SIDE
 
@@ -67,3 +80,9 @@ Certificate was added to keystore
 11) Add the downloaded public key into the keystore at client side (truststore)
 
 `keytool -keystore kafka.client.truststore.jks -alias CARoot -import -file ca-cert -storepass $CLIPASS -keypass $CLIPASS -noprompt`
+
+12) Now add below properties into the kafka client properties
+
+`security.protocol=SSL`
+`ssl.truststore.location=/Users/vasanths/kafka_security/ssl/kafka.client.truststore.jks`
+`ssl.truststore.password=clientsecret`

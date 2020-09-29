@@ -94,3 +94,6 @@ Can test this using below
 `kafka-console-consumer --bootstrap-server ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com:9093 --topic kafka-security-topic --consumer.config ~/kafka_security/ssl/kafka_client.properties`
 
 ![](https://github.com/vasanthsumanath/MyWIKI/blob/master/Screen%20Shot%202020-09-29%20at%203.21.59%20PM.png)
+
+# Enabling SSL Authentication
+

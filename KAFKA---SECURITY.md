@@ -15,6 +15,8 @@ ca-key will hold the private key and ca-cert will hold the public key.
 `export SRVPASS=serversecret`
 `keytool -genkey -keystore kafka.server.keystore.jks -validity 365 -storepass $SRVPASS -keypass $SRVPASS -dname "CN=ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com" -storetype pkcs12`
 
+![](https://github.com/vasanthsumanath/MyWIKI/blob/master/Screen%20Shot%202020-09-29%20at%203.21.59%20PM.png)
+
 `keytool -genkey -keystore kafka.server.keystore.jks -validity 365 -storepass $SRVPASS -keypass $SRVPASS -dname "CN=ec2-52-77-68-20.ap-southeast-1.compute.amazonaws.com" -storetype pkcs12 -keyalg RSA`
 
 Use above command to avoid below error why trying to connect to seerveering using port 9093

@@ -191,3 +191,10 @@ To create DB for our Realm
 Creating Principle
 
 `sudo kadmin.local -q "add_principal -pw this-is-unsecure admin/admin"`
+
+
+Restart Kerberos services
+
+`sudo systemctl restart krb5kdc`
+
+`sudo systemctl restart kadmin`

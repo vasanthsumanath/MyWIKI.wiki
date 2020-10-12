@@ -159,3 +159,31 @@ Edit the kadm5.acl to include the principle related to KAFKA.SECURE realm
 `sudo vi /var/kerberos/krb5kdc/kadm5.acl`
 
 `*/admin@KAFKA.SECURE    *`
+
+Adding our realm info into the kerberos conf
+
+`sudo vi /etc/krb5.conf`
+
+# Configuration snippets may be placed in this directory as well
+includedir /etc/krb5.conf.d/
+
+`
+[logging]
+ default = FILE:/var/log/krb5libs.log
+ kdc = FILE:/var/log/krb5kdc.log
+ admin_server = FILE:/var/log/kadmind.log
+
+[libdefaults]
+ default_realm = KAFKA.SECURE
+ kdc_timesync = 1
+ ticket_lifetime = 24h
+
+[realms]
+ KAFKA.SECURE = {
+  kdc = ec2-18-141-169-36.ap-southeast-1.compute.amazonaws.com
+  admin_server = ec2-18-141-169-36.ap-southeast-1.compute.amazonaws.com
+ }
+`
+
+To create DB for our Realm
+`sudo /usr/sbin/kdb5_util create -s -r KAFKA.SECURE -P this-is-unsecure`

@@ -187,3 +187,7 @@ includedir /etc/krb5.conf.d/
 
 To create DB for our Realm
 `sudo /usr/sbin/kdb5_util create -s -r KAFKA.SECURE -P this-is-unsecure`
+
+Creating Principle
+
+`sudo kadmin.local -q "add_principal -pw this-is-unsecure admin/admin"`

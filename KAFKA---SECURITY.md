@@ -153,3 +153,9 @@ Edit the kdc.conf to include the KAFKA.SECURE realm
   `admin_keytab = /var/kerberos/krb5kdc/kadm5.keytab`
   `supported_enctypes = aes256-cts:normal aes128-cts:normal des3-hmac-sha1:normal arcfour-hmac:normal camellia256-cts:normal camellia128-cts:normal des-hmac-sha1:normal des-cbc-md5:normal des-cbc-crc:normal`
  `}`
+
+Edit the kadm5.acl to include the principle related to KAFKA.SECURE realm
+
+`sudo vi /var/kerberos/krb5kdc/kadm5.acl`
+
+`*/admin@KAFKA.SECURE    *`

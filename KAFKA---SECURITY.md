@@ -133,3 +133,8 @@ At the client side add the below properties
 `ssl.keystore.location=/Users/vasanths/kafka_security/ssl/kafka.client.keystore.jks`
 `ssl.keystore.password=clientsecret`
 `ssl.key.password=clientsecret`
+
+
+# Installing Kerberos Server
+
+`sudo yum install -y krb5-server`
